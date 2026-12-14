@@ -1,0 +1,3 @@
+<div class="tj-clients">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <ul class="tj-clients__list">{% for c in clients %}<li>{% if c.logo %}<img src="{{ c.logo }}" alt="{{ c.client_name }}">{% else %}<span>{{ c.client_name }}</span>{% endif %}</li>{% endfor %}</ul>
+</div>

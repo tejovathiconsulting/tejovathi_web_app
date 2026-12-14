@@ -1,0 +1,3 @@
+<div class="tj-steps">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <ol class="tj-steps__list">{% for s in steps %}<li><h3>{{ s.step_title }}</h3><p>{{ s.content }}</p></li>{% endfor %}</ol>
+</div>

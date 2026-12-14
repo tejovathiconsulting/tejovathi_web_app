@@ -1,0 +1,11 @@
+{% set lmap = {'Essence':'blue','Engagement':'orange','Expertise':'green','Experience':'navy'} %}
+<div class="tj-assess">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-assess__grid">{% for a in items %}
+  <article class="tj-assess__item tj-assess__item--{{ lmap[a.layer or 'Essence'] }}">
+   <div class="tj-assess__top"><span class="tj-assess__code">{{ a.code }}</span><span class="tj-assess__layer">{{ a.layer }}</span></div>
+   <h3>{{ a.name }}</h3>
+   <p class="tj-assess__measures">{{ a.measures }}</p>
+   <dl><dt>Use it to</dt><dd>{{ a.use_case }}</dd><dt>You get</dt><dd>{{ a.benefit }}</dd></dl>
+   {% if a.url %}<a class="tj-card__link" href="{{ a.url }}">Learn more &rarr;</a>{% endif %}
+  </article>{% endfor %}</div>
+</div>

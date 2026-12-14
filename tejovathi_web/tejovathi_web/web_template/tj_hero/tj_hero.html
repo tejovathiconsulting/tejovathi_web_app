@@ -1,0 +1,18 @@
+<header class="tj-hero tj-hero--{{ (theme_style or 'Light')|lower }}{% if not image %} tj-hero--no-media{% endif %}">
+ <div class="tj-hero__text">
+  {% if eyebrow %}<span class="tj-eyebrow">{{ eyebrow }}</span>{% endif %}
+  <h1>{{ title }}</h1>
+  {% if subtitle %}<p class="tj-lead">{{ subtitle }}</p>{% endif %}
+  {% if primary_action_label or secondary_action_label %}<div class="tj-actions">
+   {% if primary_action_label %}<a class="btn tj-btn-primary" href="{{ primary_action or '#' }}">{{ primary_action_label }}</a>{% endif %}
+   {% if secondary_action_label %}<a class="btn tj-btn-ghost" href="{{ secondary_action or '#' }}">{{ secondary_action_label }}</a>{% endif %}
+  </div>{% endif %}
+  {% if proof_line %}<p class="tj-proof">{{ proof_line }}</p>{% endif %}
+ </div>
+ {% if image %}<div class="tj-hero__media">
+  <figure class="tj-hero__frame">
+   <img src="{{ image }}" alt="{{ image_alt or title }}" loading="eager" decoding="async" onerror="this.onerror=null;this.src='/assets/tejovathi_web/images/tejovathi-consulting-logo.png';this.classList.add('tj-img-fallback');">
+   {% if image_caption %}<figcaption class="tj-hero__caption">{{ image_caption }}</figcaption>{% endif %}
+  </figure>
+ </div>{% endif %}
+</header>

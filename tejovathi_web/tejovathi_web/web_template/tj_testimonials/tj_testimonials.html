@@ -1,0 +1,4 @@
+<div class="tj-quotes">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-quotes__grid">{% for q in quotes %}
+  <figure class="tj-quote"><blockquote>{{ q.content }}</blockquote><figcaption><strong>{{ q.full_name }}</strong><span>{{ q.designation }}</span></figcaption></figure>{% endfor %}</div>
+</div>

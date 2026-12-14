@@ -1,0 +1,11 @@
+{% set cmap = {'Blue':'blue','Orange':'orange','Green':'green','Navy':'navy','Lime':'lime'} %}
+<div class="tj-cards">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-cards__grid" data-columns="{{ columns or 3 }}">{% for c in cards %}
+  <a class="tj-card tj-card--{{ cmap[c.color or 'Blue'] }}" href="{{ c.url or '#' }}">
+   <span class="tj-card__bar"></span>
+   <h3>{{ c.card_title }}</h3>
+   {% if c.outcome %}<p class="tj-card__outcome">{{ c.outcome }}</p>{% endif %}
+   {% if c.content %}<p class="tj-card__text">{{ c.content }}</p>{% endif %}
+   {% if c.link_label %}<span class="tj-card__link">{{ c.link_label }} &rarr;</span>{% endif %}
+  </a>{% endfor %}</div>
+</div>

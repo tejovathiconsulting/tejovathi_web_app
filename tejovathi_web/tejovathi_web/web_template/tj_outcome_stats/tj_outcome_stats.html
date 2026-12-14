@@ -1,0 +1,6 @@
+<div class="tj-stats">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-stats__grid">{% for s in stats %}
+  <div class="tj-stat"><div class="tj-stat__value">{{ s.value }}</div><div class="tj-stat__label">{{ s.label }}</div>{% if s.note %}<p>{{ s.note }}</p>{% endif %}</div>
+ {% endfor %}</div>
+ {% if footnote %}<p class="tj-footnote">{{ footnote }}</p>{% endif %}
+</div>

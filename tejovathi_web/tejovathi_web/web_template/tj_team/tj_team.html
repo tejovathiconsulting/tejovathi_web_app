@@ -1,0 +1,10 @@
+<section class="tj-team" aria-label="{{ title or 'Leadership team' }}">
+ {% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-team__grid">{% for m in members %}
+  <article class="tj-member">
+   {% if m.image %}<img src="{{ m.image }}" alt="{{ m.member_name }}" loading="lazy" decoding="async" onerror="this.style.display='none';">
+   {% else %}<div class="tj-member__monogram" aria-hidden="true">{{ (m.member_name or 'TC').replace('Dr. (h.c.) ', '')[:2]|upper }}</div>{% endif %}
+   <div><h3>{{ m.member_name }}</h3><p class="tj-member__role">{{ m.role }}</p><p>{{ m.bio }}</p>
+   {% if m.linkedin %}<a class="tj-card__link" href="{{ m.linkedin }}" target="_blank" rel="noopener">LinkedIn &rarr;</a>{% endif %}</div>
+  </article>{% endfor %}</div>
+</section>

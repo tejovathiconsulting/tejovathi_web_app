@@ -1,0 +1,18 @@
+<section class="tj-aud" aria-label="{{ title or 'Audience pathways' }}">
+ {% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-aud__grid">
+ {% for p in ['org','ind'] %}
+  {% set t = values[p ~ '_title'] %}{% set pts = values[p ~ '_points'] or '' %}{% set img = values[p ~ '_image'] %}
+  <article class="tj-aud__panel tj-aud__panel--{{ p }}">
+   {% if img %}<div class="tj-aud__media"><img src="{{ img }}" alt="{{ t }}" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none';"></div>{% endif %}
+   <div class="tj-aud__body">
+    <div>
+     <h3>{{ t }}</h3><p>{{ values[p ~ '_text'] }}</p>
+     <ul class="tj-ticks">{% for line in pts.split('\n') if line.strip() %}<li>{{ line }}</li>{% endfor %}</ul>
+    </div>
+    <div><a class="btn {{ 'tj-btn-primary' if p == 'org' else 'tj-btn-accent' }}" href="{{ values[p ~ '_url'] or '#' }}">{{ values[p ~ '_label'] }}</a></div>
+   </div>
+  </article>
+ {% endfor %}
+ </div>
+</section>

@@ -1,0 +1,58 @@
+{
+ "creation": "2026-12-04 09:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Web Template",
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Heading",
+   "reqd": 0
+  },
+  {
+   "fieldname": "subtitle",
+   "fieldtype": "Small Text",
+   "label": "Intro",
+   "reqd": 0
+  },
+  {
+   "fieldname": "footnote",
+   "fieldtype": "Small Text",
+   "label": "Footnote (basis of the figures)",
+   "reqd": 0
+  },
+  {
+   "fieldname": "stats",
+   "fieldtype": "Table Break",
+   "label": "Outcomes",
+   "reqd": 0
+  },
+  {
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "label": "Value (e.g. 25%)",
+   "reqd": 0
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "label": "Outcome",
+   "reqd": 0
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Detail",
+   "reqd": 0
+  }
+ ],
+ "idx": 0,
+ "modified": "2026-12-04 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tejovathi Web",
+ "name": "TJ Outcome Stats",
+ "owner": "Administrator",
+ "standard": 1,
+ "template": "",
+ "type": "Section"
+}

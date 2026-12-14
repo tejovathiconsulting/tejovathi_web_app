@@ -1,0 +1,8 @@
+<div class="tj-co">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-co__head"><span>The challenge</span><span>The outcome</span><span>How we get there</span></div>
+ {% for r in rows %}<div class="tj-co__row">
+  <div class="tj-co__challenge">{{ r.challenge }}</div>
+  <div class="tj-co__outcome">{{ r.outcome }}</div>
+  <div class="tj-co__how">{{ r.how }}</div>
+ </div>{% endfor %}
+</div>

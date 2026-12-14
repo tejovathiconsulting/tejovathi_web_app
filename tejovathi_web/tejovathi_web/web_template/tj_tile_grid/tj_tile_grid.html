@@ -1,0 +1,7 @@
+{% set cmap = {'Blue':'blue','Orange':'orange','Green':'green','Navy':'navy','Lime':'lime'} %}
+<div class="tj-tiles">{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}
+ <div class="tj-tiles__grid" data-columns="{{ columns or 4 }}">{% for t in tiles %}
+  {% if t.url %}<a class="tj-tile tj-tile--{{ cmap[t.color or 'Blue'] }}" href="{{ t.url }}">{% else %}<div class="tj-tile tj-tile--{{ cmap[t.color or 'Blue'] }}">{% endif %}
+   <h3>{{ t.tile_title }}</h3>{% if t.content %}<p>{{ t.content }}</p>{% endif %}
+  {% if t.url %}</a>{% else %}</div>{% endif %}{% endfor %}</div>
+</div>

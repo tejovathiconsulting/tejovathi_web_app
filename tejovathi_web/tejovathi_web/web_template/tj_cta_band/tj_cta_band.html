@@ -1,0 +1,5 @@
+<div class="tj-cta"><div class="tj-cta__text"><h2>{{ title }}</h2>{% if subtitle %}<p>{{ subtitle }}</p>{% endif %}</div>
+ <div class="tj-cta__actions">
+  {% if primary_action_label %}<a class="btn tj-btn-accent" href="{{ primary_action or '#' }}">{{ primary_action_label }}</a>{% endif %}
+  {% if secondary_action_label %}<a class="tj-cta__link" href="{{ secondary_action or '#' }}">{{ secondary_action_label }}</a>{% endif %}
+ </div></div>

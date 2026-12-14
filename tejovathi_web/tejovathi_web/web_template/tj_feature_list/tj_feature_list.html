@@ -1,0 +1,2 @@
+<div class="tj-feat"><div>{% if title %}<div class="tj-head"><h2>{{ title }}</h2>{% if subtitle %}<p class="tj-sub">{{ subtitle }}</p>{% endif %}</div>{% endif %}</div>
+ <div><ul class="tj-ticks tj-ticks--lg">{% for line in (points or '').split('\n') if line.strip() %}<li>{{ line }}</li>{% endfor %}</ul>{% if note %}<p class="tj-footnote">{{ note }}</p>{% endif %}</div></div>
